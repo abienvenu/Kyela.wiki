@@ -101,7 +101,7 @@ Stop the app server
 php app/console server:stop
 ```
 
-Stop the app server listening on a different port
+Start the app server listening on a different port
 ```
 php app/console server:start 127.0.0.1:61234
 ```

@@ -62,6 +62,15 @@ Dump the assets :
 app/console assetic:dump
 ```
 
+Set up database connection parameters in `app/config/parameters.yml`
+```
+    database_host: 127.0.0.1
+    database_port: YOUR_PORT
+    database_name: symfony
+    database_user: YOUR_USER
+    database_password: YOUR_PASSWORD
+```
+
 ## Loading examples
 Fixtures are available to automatically load examples (concert and picnic).
 
@@ -73,15 +82,6 @@ composer require "doctrine/doctrine-fixtures-bundle ^2.2"
 Register the bundle
 ```
 sed -i -e "s#new AppBundle\\\AppBundle(),#new Doctrine\\\Bundle\\\FixturesBundle\\\DoctrineFixturesBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new AppBundle\\\AppBundle(),#" app/AppKernel.php
-```
-
-Set database connection parameters in `app/config/parameters.yml`
-```
-    database_host: 127.0.0.1
-    database_port: YOUR_PORT
-    database_name: symfony
-    database_user: YOUR_USER
-    database_password: YOUR_PASSWORD
 ```
 
 Load the fixtures

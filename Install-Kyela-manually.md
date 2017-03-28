@@ -1,0 +1,64 @@
+**Purpose**: Install Kyélà manually in userspace on a Linux based machine.
+
+Requirements: PHP x.x, xxSQL x.x, Apache x.x
+
+
+
+First get into home directory, install composer and symfony
+
+```
+cd ~
+curl -LsS https://getcomposer.org/installer | php -- --install-dir=$HOME/bin --filename=composer
+curl -LsS https://symfony.com/installer -o $HOME/bin/symfony && chmod a+x $HOME/bin/symfony
+```
+
+Create a new symphony project for Kyélà, change Dir and add web components to the config.
+```
+symfony new kyela 2.8
+cd kyela
+sed -i -e "s#\"config\": {#\"config\": {\n\t\"component-dir\"\: \"web\/components\",#" $HOME/kylea/composer.json
+```
+
+Download and install the Kyélà bundle
+```
+composer require "abienvenu/kyela dev-master"
+```
+
+Add the bundle and its depedencies in your AppKernel.php
+```
+sed -i -e "s#new AppBundle\\\AppBundle(),#new Symfony\\\Bundle\\\AsseticBundle\\\AsseticBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new Abienvenu\\\KyelaBundle\\\KyelaBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new AppBundle\\\AppBundle(),#" app/AppKernel.php
+```
+
+Include the route from your $HOME/kylea/app/config/routing.yml 
+```
+cat <<__EOF__ >> app/config/routing.yml
+kyela:
+    resource: "@KyelaBundle/Resources/config/routing.yml"
+    prefix: /kyela
+__EOF__
+```
+
+Include the config from your app/config/config.yml
+```
+sed -i -e "s#imports:#imports:\n\ \ \ \ - { resource: "@KyelaBundle/Resources/config/config.yml" }#" app/config/config.yml
+```
+
+Add Kyela to the bundles handled by assetic in app/config/config.yml
+```
+cat <<__EOF__ >> app/config/config.yml
+
+# Kyela Bundles
+assetic:
+    bundles:        [ 'KyelaBundle' ]
+    filters:
+        cssrewrite: ~
+__EOF__
+```
+
+Dump the assets :
+```
+app/console assetic:dump
+```
+
+-----
+To be continued...

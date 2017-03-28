@@ -1,4 +1,4 @@
-**Purpose**: Install Kyélà native in userspace on a Linux based machine.
+**Purpose**: Install Kyélà native in userspace (without the need of root or Docker) on a Linux based machine.
 
 
 

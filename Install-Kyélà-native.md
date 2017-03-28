@@ -64,6 +64,10 @@ app/console assetic:dump
 
 Set up database connection parameters in `app/config/parameters.yml`
 ```
+nano app/config/parameters.yml
+```
+
+```
     database_host: 127.0.0.1
     database_port: YOUR_PORT
     database_name: symfony

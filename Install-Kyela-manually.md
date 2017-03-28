@@ -29,7 +29,7 @@ Add the bundle and its depedencies in your AppKernel.php
 sed -i -e "s#new AppBundle\\\AppBundle(),#new Symfony\\\Bundle\\\AsseticBundle\\\AsseticBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new Abienvenu\\\KyelaBundle\\\KyelaBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new AppBundle\\\AppBundle(),#" app/AppKernel.php
 ```
 
-Include the route from your $HOME/kylea/app/config/routing.yml 
+Include the route from your app/config/routing.yml 
 ```
 cat <<__EOF__ >> app/config/routing.yml
 kyela:

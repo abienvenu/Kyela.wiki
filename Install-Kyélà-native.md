@@ -70,10 +70,16 @@ nano app/config/parameters.yml
 ```
     database_host: 127.0.0.1
     database_port: YOUR_PORT
-    database_name: symfony
+    database_name: symfony_kyela
     database_user: YOUR_USER
     database_password: YOUR_PASSWORD
 ```
+
+Create database 
+```
+app/console doctrine:database:create
+```
+
 
 ## Loading examples
 Fixtures are available to automatically load examples (concert and picnic).

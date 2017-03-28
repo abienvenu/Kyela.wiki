@@ -3,7 +3,8 @@
 Requirements: PHP x.x, xxSQL x.x, Apache x.x
 
 
-# Installation
+## Installation
+# Basic install
 First get into home directory, install composer and symfony
 
 ```
@@ -60,7 +61,7 @@ Dump the assets :
 app/console assetic:dump
 ```
 
-# Loading examples
+## Loading examples
 Fixtures are available to automatically load examples (concert and picnic).
 
 Install DoctrineFixturesBundle
@@ -73,7 +74,43 @@ Register the bundle
 sed -i -e "s#new AppBundle\\\AppBundle(),#new Doctrine\\\Bundle\\\FixturesBundle\\\DoctrineFixturesBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new AppBundle\\\AppBundle(),#" app/AppKernel.php
 ```
 
+Set database connection parameters in `app/config/parameters.yml`
+```
+    database_host: 127.0.0.1
+    database_port: YOUR_PORT
+    database_name: symfony
+    database_user: YOUR_USER
+    database_password: YOUR_PASSWORD
+```
+
 Load the fixtures
+```
+php app/console doctrine:schema:create
+php app/console doctrine:fixtures:load --append
+```
+
+## Run Kyélà
+Start the app server
+```
+php app/console server:start
+```
+
+# Control 
+Stop the app server
+```
+php app/console server:stop
+```
+
+Stop the app server listening on a different port
+```
+php app/console server:start 127.0.0.1:61234
+```
+
+Stop the app server listening on a different port
+```
+php app/console server:stop 127.0.0.1:61234
+```
+
 
 -----
 To be continued...

@@ -62,7 +62,7 @@ Dump the assets :
 app/console assetic:dump
 ```
 
-Set up database connection parameters in `app/config/parameters.yml`
+Set up database connection parameters for MySQL in `app/config/parameters.yml`
 ```
 nano app/config/parameters.yml
 ```

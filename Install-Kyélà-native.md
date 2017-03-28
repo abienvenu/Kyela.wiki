@@ -1,9 +1,9 @@
-**Purpose**: Install Kyélà manually in userspace on a Linux based machine.
+**Purpose**: Install Kyélà native in userspace on a Linux based machine.
 
 Requirements: PHP x.x, xxSQL x.x, Apache x.x
 
 
-
+# Installation
 First get into home directory, install composer and symfony
 
 ```
@@ -59,6 +59,21 @@ Dump the assets :
 ```
 app/console assetic:dump
 ```
+
+# Loading examples
+Fixtures are available to automatically load examples (concert and picnic).
+
+Install DoctrineFixturesBundle
+```
+composer require "doctrine/doctrine-fixtures-bundle ^2.2"
+```
+
+Register the bundle
+```
+sed -i -e "s#new AppBundle\\\AppBundle(),#new Doctrine\\\Bundle\\\FixturesBundle\\\DoctrineFixturesBundle(),\n\ \ \ \ \ \ \ \ \ \ \ \ new AppBundle\\\AppBundle(),#" app/AppKernel.php
+```
+
+Load the fixtures
 
 -----
 To be continued...

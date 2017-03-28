@@ -1,10 +1,11 @@
 **Purpose**: Install Kyélà native in userspace on a Linux based machine.
 
+
+
+# Installation
 Requirements: PHP x.x, MySQL x.x, Apache x.x
 
-
-## Installation
-# Basic install
+## Basic install
 First get into home directory, install composer and symfony
 
 ```
@@ -48,7 +49,7 @@ Add Kyela to the bundles handled by assetic in app/config/config.yml
 ```
 cat <<__EOF__ >> app/config/config.yml
 
-# Kyela Bundles
+## Kyela Bundles
 assetic:
     bundles:        [ 'KyelaBundle' ]
     filters:
@@ -95,7 +96,7 @@ Start the app server
 php app/console server:start
 ```
 
-# Control 
+# Control Kyélà
 Stop the app server
 ```
 php app/console server:stop

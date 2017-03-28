@@ -1,6 +1,6 @@
 **Purpose**: Install Kyélà native in userspace on a Linux based machine.
 
-Requirements: PHP x.x, xxSQL x.x, Apache x.x
+Requirements: PHP x.x, MySQL x.x, Apache x.x
 
 
 ## Installation

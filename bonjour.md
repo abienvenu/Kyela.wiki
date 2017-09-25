@@ -10,4 +10,9 @@ exemple :
 ...............................................................< ligne heures  
 ..............matin apm..................matin apm............< ligne textes libres  
 
+(ajouté 2017-09-25)
+- En l'absence de trace de mise à jour, il est difficile au visiteur de savoir la date de validité des infos qu'il consulte (quand ont-elles été actualisées ou notées encore valables par leurs auteurs respectifs ?).
+On peut imaginer, à droite des boutons "participants", une colonne instant de dernière visite de chacun ("5mn", "3jours").
+
+
 cordialement

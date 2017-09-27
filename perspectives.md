@@ -6,8 +6,11 @@ jpl-brz : tests en cours de la dernière version
 exemple *:
 
 ..................septembre (ou 09 ?)..................< ligne mois  
+
 ........18.......19.......20.......21.......22.........< ligne jour ou num semaine ISO en wNN
+
 ...............................................................< ligne heures  (existe)
+
 ..............matin apm..................matin apm............< ligne textes libres (exemples)
 
 (ajouté 2017-09-25)

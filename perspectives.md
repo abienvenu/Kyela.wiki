@@ -6,12 +6,13 @@ jpl-brz : tests en cours de la dernière version
 exemple *:
 
 ..................septembre (ou 09 ?)..................< ligne mois  
-........18.......19.......20.......21.......22.........< ligne jour ou num semaine  
-...............................................................< ligne heures  
-..............matin apm..................matin apm............< ligne textes libres  
+........18.......19.......20.......21.......22.........< ligne jour ou num semaine ISO en wNN
+...............................................................< ligne heures  (existe)
+..............matin apm..................matin apm............< ligne textes libres (exemples)
 
 (ajouté 2017-09-25)
 - En l'absence de trace de mise à jour, il est difficile au visiteur de savoir la date de validité des infos qu'il consulte (quand ont-elles été actualisées ou notées encore valables par leurs auteurs respectifs ?).
-On peut imaginer, à droite des boutons "participants", une colonne instant de dernière visite de chacun ("5mn", "3jours"), cette indication variable étant peut-être difficile à inclure dans le bouton sous chaque choix.
+On peut imaginer en première approche, à droite des boutons "participants", une colonne instant de dernière visite de chacun ("5mn", "3jours"), car cette indication variable est peut-être difficile à inclure dans le bouton sous chaque choix et en petits caractères.
+(ajouté 2017-09-27) dernière visite suffit si l'auteur de la ligne considère qu'il n'a rien à changer.
 cordialement
 * pb format tableau dans ce wiki.

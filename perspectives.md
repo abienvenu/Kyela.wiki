@@ -20,4 +20,11 @@ On peut imaginer en première approche, à droite des boutons "participants", un
 (ajouté 2017-09-27)
 - * dernière visite suffit si l'auteur de la ligne considère qu'il n'a rien à changer.
 cordialement
-* pb format tableau dans ce wiki.
+* (au passage pb personnel pour former un tableau dans ce wiki).
+
+2017-10-02
+pb qui apparaissent en usage réel avec ce type d'outil initial "simple", après compléments ci-dessus :
+- homogénéiser deux instances de Kyéla ou plus qui auraient besoin des mêmes réglages d'ensemble (dates et moments journée, réponses, ...) mais pour deux groupes consultés distincts (ou plus).
+- visions possibles temporaires fusionnées des kyélà homogènes ci-dessus pour l'organisateur (addition de 3 Kyéla, puis vision 2 par 2 groupes, ou les 3, pour 4, 3 par 3 groupes ou les 4, etc ...).
+mais c'est peut-être au-delà des plus possibles pour le moment.
+cordialement
